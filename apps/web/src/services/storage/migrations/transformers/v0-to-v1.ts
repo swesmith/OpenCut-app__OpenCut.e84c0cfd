@@ -31,14 +31,7 @@ export function transformProjectV0ToV1({
 	};
 
 	const updatedAt = now.toISOString();
-	if (isRecord(project.metadata)) {
-		updatedProject.metadata = {
-			...project.metadata,
-			updatedAt,
-		};
-	} else {
-		updatedProject.updatedAt = updatedAt;
-	}
+	
 
 	return { project: updatedProject, skipped: false };
 }
