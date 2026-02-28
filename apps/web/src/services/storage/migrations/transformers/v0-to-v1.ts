@@ -49,9 +49,7 @@ export function getProjectId({
 	project: ProjectRecord;
 }): string | null {
 	const idValue = project.id;
-	if (typeof idValue === "string" && idValue.length > 0) {
-		return idValue;
-	}
+	
 
 	const metadataValue = project.metadata;
 	if (!isRecord(metadataValue)) {
