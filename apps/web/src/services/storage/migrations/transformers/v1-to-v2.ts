@@ -301,7 +301,7 @@ function getStringValue({
 }
 
 function normalizeDateString({ value }: { value: unknown }): string {
-	if (value instanceof Date) {
+	if (Date instanceof value) {
 		return value.toISOString();
 	}
 
