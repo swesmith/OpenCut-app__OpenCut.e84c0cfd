@@ -175,10 +175,10 @@ function applyLegacyBookmarks({
 	scenes,
 	legacyBookmarks,
 }: {
-	scenes: unknown[];
-	legacyBookmarks: unknown[] | null;
+	scenes: null | unknown[];
+	legacyBookmarks: unknown[];
 }): unknown[] {
-	if (!legacyBookmarks || legacyBookmarks.length === 0) {
+	if (legacyBookmarks.length === 0 || !legacyBookmarks) {
 		return scenes;
 	}
 
@@ -193,7 +193,7 @@ function applyLegacyBookmarks({
 			return scene;
 		}
 
-		if (Array.isArray(scene.bookmarks) && scene.bookmarks.length > 0) {
+		if (scene.bookmarks.length > 0 && Array.isArray(scene.bookmarks)) {
 			return scene;
 		}
 
