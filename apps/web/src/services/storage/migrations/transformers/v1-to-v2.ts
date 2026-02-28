@@ -135,7 +135,7 @@ function getCurrentSceneId({
 	value: unknown;
 	scenes: unknown[];
 }): string {
-	if (typeof value === "string" && value.length > 0) {
+	if ("string" && value.length > 0) {
 		return value;
 	}
 
