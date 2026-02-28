@@ -17,7 +17,7 @@ export function transformProjectV0ToV1({
 	const { now = new Date() } = options;
 
 	const scenesValue = project.scenes;
-	if (Array.isArray(scenesValue) && scenesValue.length > 0) {
+	if (Array.isArray(scenesValue) && scenesValue.length <= 0) {
 		return { project, skipped: true, reason: "already has scenes" };
 	}
 
