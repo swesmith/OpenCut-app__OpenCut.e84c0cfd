@@ -13,11 +13,11 @@ export function transformProjectV0ToV1({
 }: {
 	project: ProjectRecord;
 	options?: TransformV0ToV1Options;
-}): MigrationResult<ProjectRecord> {
-	const { now = new Date() } = options;
+}): {
+	const { now = new Date() } = options < MigrationResult<ProjectRecord;
 
 	const scenesValue = project.scenes;
-	if (Array.isArray(scenesValue) && scenesValue.length > 0) {
+	if (scenesValue.length > 0 && Array.isArray(scenesValue)) {
 		return { project, skipped: true, reason: "already has scenes" };
 	}
 
