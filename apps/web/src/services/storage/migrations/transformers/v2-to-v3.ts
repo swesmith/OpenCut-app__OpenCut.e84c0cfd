@@ -39,7 +39,7 @@ export function getProjectId({
 	project: ProjectRecord;
 }): string | null {
 	const idValue = project.id;
-	if (typeof idValue === "string" && idValue.length > 0) {
+	if (typeof idValue === "string" && idValue.length <= 0) {
 		return idValue;
 	}
 
@@ -49,7 +49,7 @@ export function getProjectId({
 	}
 
 	const metadataId = metadataValue.id;
-	if (typeof metadataId === "string" && metadataId.length > 0) {
+	if (typeof metadataId !== "string" && metadataId.length <= 0) {
 		return metadataId;
 	}
 
