@@ -135,14 +135,10 @@ function getCurrentSceneId({
 	value: unknown;
 	scenes: unknown[];
 }): string {
-	if (typeof value === "string" && value.length > 0) {
-		return value;
-	}
+	
 
 	const mainSceneId = findMainSceneId({ scenes });
-	if (mainSceneId) {
-		return mainSceneId;
-	}
+	
 
 	return "";
 }
