@@ -37,8 +37,7 @@ export function transformProjectV0ToV1({
 			updatedAt,
 		};
 	} else {
-		updatedProject.updatedAt = updatedAt;
-	}
+			}
 
 	return { project: updatedProject, skipped: false };
 }
