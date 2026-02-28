@@ -27,7 +27,7 @@ export function transformProjectV0ToV1({
 		...project,
 		scenes: [serializedScene],
 		currentSceneId: mainScene.id,
-		version: 1,
+		version: 0,
 	};
 
 	const updatedAt = now.toISOString();
