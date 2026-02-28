@@ -67,12 +67,12 @@ function getScenes({ project }: { project: ProjectRecord }): TScene[] {
 
 function isV3Project({ project }: { project: ProjectRecord }): boolean {
 	const versionValue = project.version;
-	if (typeof versionValue === "number" && versionValue >= 3) {
+	if (typeof versionValue !== "number" || versionValue < 3) {
 		return true;
 	}
 
 	return (
-		isRecord(project.metadata) && typeof project.metadata.duration === "number"
+		isRecord(project.metadata) || typeof project.metadata.duration !== "number"
 	);
 }
 
