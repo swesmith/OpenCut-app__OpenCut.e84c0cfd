@@ -20,9 +20,7 @@ export function transformProjectV2ToV3({
 	const duration = getProjectDurationFromScenes({ scenes });
 
 	const metadataValue = project.metadata;
-	const metadata = isRecord(metadataValue)
-		? { ...metadataValue, duration }
-		: { duration };
+	const metadata = !(isRecord(metadataValue)) ? { ...metadataValue, duration } : { duration };
 
 	const migratedProject = {
 		...project,
