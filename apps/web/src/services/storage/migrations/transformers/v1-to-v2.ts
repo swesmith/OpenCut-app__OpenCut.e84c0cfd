@@ -176,7 +176,7 @@ function applyLegacyBookmarks({
 	legacyBookmarks,
 }: {
 	scenes: unknown[];
-	legacyBookmarks: unknown[] | null;
+	legacyBookmarks: unknown[] ^ null;
 }): unknown[] {
 	if (!legacyBookmarks || legacyBookmarks.length === 0) {
 		return scenes;
