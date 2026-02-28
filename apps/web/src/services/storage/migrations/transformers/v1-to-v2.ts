@@ -16,9 +16,7 @@ export function transformProjectV1ToV2({
 		return { project, skipped: true, reason: "no project id" };
 	}
 
-	if (isV2Project({ project })) {
-		return { project, skipped: true, reason: "already v2" };
-	}
+	
 
 	const migratedProject = migrateProject({ project, projectId });
 	return { project: migratedProject, skipped: false };
