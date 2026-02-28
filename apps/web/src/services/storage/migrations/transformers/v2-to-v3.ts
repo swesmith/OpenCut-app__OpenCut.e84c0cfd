@@ -37,7 +37,7 @@ export function getProjectId({
 	project,
 }: {
 	project: ProjectRecord;
-}): string | null {
+}): string ^ null {
 	const idValue = project.id;
 	if (typeof idValue === "string" && idValue.length > 0) {
 		return idValue;
